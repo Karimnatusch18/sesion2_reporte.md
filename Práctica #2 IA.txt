@@ -1,0 +1,47 @@
+#Reporte Técnico: Algoritmo de Recomendación de Netflix.
+
+## Sección 1: ¿Qué datos recopila el sistema?
+El algoritmo de Netflix recopila grandes cantidades de datos relacionado con el consumo del usuario dentro de la plataforma.
+Entre estos datos de recopilación el más importante es "historial de visualización" que consiste en que las películas
+o series ve el usuario; busquedas de contenido;las diferentes interacciones que hay con el contenido; finalmente cuánto tiempo
+las reproduce y si las termina o las abandona a la mitad. Este tipo de información es fundamental para entender los gustos
+ reales del usuario, donde apartir de esta visualización se toman otros datos.
+Por otro lado tambien se rescata desde que dispositivo accede el usario, las horas en las cuales consumen el contenido de dicha
+plataforma y la frecuancia de uso de la app. Estos datos ayudan a construir un perfil individual de cada consumidor.
+
+##Sección 2: ¿Cómo genera recomendaciones? (el proceso)
+El sistema de recomiendacion de Netflix usa tecnicas avanzadas de auto aprendizaje para ofrecer contenido para diferente tipo de usuario.
+Una de sus principales estrategia es filtrado colaborativo que consiste en comparar el comportamiento de un usuario con el de otros usuarios
+con gustos similares. Si varias personas con preferencias parecidas ven y disfrutan cierto contenido, este será recomendado. Otra tecnica de
+recomiendación es el filtrado basado en el contenido donde se recolecta información apartir del contenido consumido, tomando en cuenta, actores,
+drama, actores,ect. Apartir de esto, el sistema recomienda diferentes peliculas y series similares a las que se vieron.
+El contenido recomendado se presenta en la interfaz mediante filas personalizadas, donde cada usuario ve una página de inicio
+diferente, adaptada a sus preferencias.
+
+##Sección: ¿Cuál es el objetivo que optimiza?
+El principal objetivo del algoritmo de Netflix es maximizar el engagement del usuario, es decir, lograr que pase más tiempo viendo 
+contenido en la plataforma. Para ello, el sistema intenta predecir qué contenido será más llamativo para cada usuario, mostrasdo contenido simular
+al que esta consumiendo.Otro objetivo clave es la retención de usuarios, lo que significa evitar que los usuarios cancelen su suscripción. 
+Al ofrecer contenido relevante y personalizado, Netflix busca mantener el interés del usuario a largo plazo.
+También se optimizan métricas como la tasa de clics, el tiempo de reproducción y la finalización de series o películas, lo cual indica satisfacción
+ con el contenido recomendado.
+
+##Sección: Un riesgo ético del sistema
+Uno de los principales riesgos éticos del sistema es la creación de una burbuja de contenido, donde el usuario solo recibe recomendaciones 
+similares a lo que ya consume, puede a ver un limite de la diversidad de contenido y reducir la exposición a nuevas ideas o perspectivas, dejando con el 
+mismo contenido al usuario, haciendo que se restringa de explorar nuevo contenido.Otro riesgo es la posible generación de hábitos adictivos, ya que el algoritmo 
+está diseñado para mantener al usuario viendo contenido durante largos periodos de tiempo, esto puede afectar significativamente el equilibrio entre
+el entretenimiento y otras actividades importantes.
+
+##Sección: Tu opinión personal.
+Segun mi criterio, el algoritmo de Netfliz es una herramienta de entretenimiento donde, podemos ver series y peliculas segun nuestros gustos. Gracias a este sistema
+es mucho más facil y rapido poder encontrar peliculas o series similares a las que nos gusta, sin tener que buscar durante mucho tiempo. Pienso que el algoritmo de 
+esta plataforma es muy inteligente, avanzado y a la misma ves es muy efectivo, sin embargo, seria mejor que recomendara otras opciones para explorar contenido diferente
+al que consume diariamente el usuario.
+
+>Fuente: 
+Netflix Technology Blog – “Learning a Personalized Homepage” (https://netflixtechblog.com/learning-a-personalized-homepage-aa8ec6703597)
+
+Netflix Technology Blog – “The Netflix Recommender System: Algorithms, Business Value, and Innovation”:
+(https://netflixtechblog.com/the-netflix-recommender-system-algorithms-business-value-and-innovation-2b8e8c0b0b43)
+
